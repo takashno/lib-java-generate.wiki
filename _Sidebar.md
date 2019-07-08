@@ -1,3 +1,3 @@
-- [Home](Home)
-- [Dependency](Dependency)
+- [Home](10_Home)
+- [Dependency](20_Dependency)
 - [HowToUse](HowToUse)
