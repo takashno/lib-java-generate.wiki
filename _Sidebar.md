@@ -1,6 +1,6 @@
-- [Home](10_Home)
-- [Dependency](20_Dependency)
-- [Concept](30_Concept)
+- [Home](Home)
+- [Dependency](Dependency)
+- [Concept](Concept)
 - How To Build Java
   - Class
   - Field
