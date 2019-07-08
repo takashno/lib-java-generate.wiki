@@ -1,3 +1,3 @@
-- [lib-java-generate](lib-java-generate)
+- [Home](Home)
 - aaa
 - bbb
