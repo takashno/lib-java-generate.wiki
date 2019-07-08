@@ -1,3 +1,8 @@
 - [Home](10_Home)
 - [Dependency](20_Dependency)
-- [HowToUse](HowToUse)
+- [Concept](30_Concept)
+- How To Build Java
+  - Class
+  - Field
+  - Method
+  - Constructor
