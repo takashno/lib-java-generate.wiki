@@ -2,7 +2,8 @@
 - [Dependency](Dependency)
 - [Concept](Concept)
 - How To Build Java
-  - Class
+  - [Common](Common)
+  - [Class](Class)
   - Field
   - Method
   - Constructor
