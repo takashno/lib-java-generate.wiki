@@ -1,5 +1,7 @@
 ## 共通要素
 
+共通要素では、Class、Field、Method等に共通的に必要となる要素をまとめて紹介しています。
+
 ### JavaDoc
 
 JavaDocを作成するためには、`JavaDocModel` を構築します。  
