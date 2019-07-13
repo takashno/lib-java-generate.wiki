@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Dependency](Dependency)
 - [Concept](Concept)
-- How To Build Java
+- How To Build Java(HowToBuildJava)
   - [Common](Common)
   - [Class](Class)
   - Field
