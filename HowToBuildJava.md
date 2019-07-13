@@ -22,7 +22,35 @@ Version毎にGeneratorが存在するため、自動生成したいGeneratorを�
 どのようなGeneratorが存在するのかは、[サポートしているJavaのバージョン](https://github.com/takashno/lib-java-generate/wiki#%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%A6%E3%81%84%E3%82%8Bjava%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)は参照してください。
 
 
+#### 自動生成フローの簡易コード
 
+自動生成フローの大まかな動きをコードにしたものです。
+
+```java
+
+// 1 : GenerateContextの生成  
+GenerateContext context = new GenerateContext();
+
+// 2 : GenerateTargetの生成  
+GenerateTarget target = context.newTarget(DefaultTemplate.JAVA8);
+StringWriter sw = new StringWriter();
+target.setOutputWriter(sw);
+
+// 3 : ClassModelの生成＆構築
+ClassModel clazz =
+    ClassModel.builder()
+    ...
+    ...
+    .build();
+target.setClazz(clazz);
+
+// 4 : 任意のGeneratorによる自動生成の実行  
+Java8Generator generator = new Java8Generator();
+generator.generate(context);
+
+// 自動生成した内容をログ表示（文字列）
+log.info(sw.toString());
+```
 
 
 
