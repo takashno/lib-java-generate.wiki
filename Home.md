@@ -30,11 +30,12 @@ Javaの言語仕様に沿った [mustache](https://mustache.github.io/) テン�
 |戻り値||||◯|
 |ロジック生成|||◯|◯|
 
-## 少し便利機能
+## Example
 
-- メソッドの戻り値、引数等で指定しているクラスについて自動でimportに追加します。
-- 最終的にコードフォーマッターをかけています。
-- 固有のテンプレートを適用し、任意のモデルクラスを[mustache](https://mustache.github.io/) テンプレートで扱えます。
-- ロジック生成についても固有のテンプレートを適用し、任意のモデルクラスを[mustache](https://mustache.github.io/) テンプレートで扱えます。
-- Getter/Setterの自動生成
-- フィールドを扱うコンストラクタのロジックを自動生成
+例としていくつかのJavaクラスを出力するサンプルを用意しています。
+
+- [Java8のクラス出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8ClassGenerate.java)
+- [Java8のBeanクラス出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8BeansClassGenerate.java)
+- [Java8のインタフェース出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8InterfaceGenerate.java)
+- [Java8の抽象クラス出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8AbstractClassGenerate.java)
+- [Java8のEnum出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8EnumGenerate.java)

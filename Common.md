@@ -147,4 +147,3 @@ ArgModel arg =
 `Method` において `Return` は指定しなければ、`void` 扱いとなるため用途に応じて省略が可能です。
 戻り値を設定できる要素は、 [ClassModelの構成](HowToBuildJava#classmodelの構成) または、[サポートしている言語仕様](#サポートしている言語仕様) をご確認ください。
 
-----
