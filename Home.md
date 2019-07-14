@@ -39,3 +39,4 @@ Javaの言語仕様に沿った [mustache](https://mustache.github.io/) テン�
 - [Java8のインタフェース出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8InterfaceGenerate.java)
 - [Java8の抽象クラス出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8AbstractClassGenerate.java)
 - [Java8のEnum出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8EnumGenerate.java)
+- [Java8のクラス＋ロジック出力](https://github.com/takashno/lib-java-generate/blob/master/examples/src/main/java/example/Java8ClassLogicGenerate.java)
