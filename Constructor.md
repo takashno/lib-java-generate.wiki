@@ -4,7 +4,7 @@
 
 ```java
 ConstructorModel constructorModel = 
-    FieldModel.builder()
+    ConstructorModel.builder()
         // JavaDoc
         .javaDoc(...)
         // アノテーション

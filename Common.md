@@ -1,10 +1,10 @@
-## 共通要素
+Class、Field、Method等に共通的に必要となる要素を共通という扱いとしてまとめて紹介しています。
 
-共通要素では、Class、Field、Method等に共通的に必要となる要素をまとめて紹介しています。
+## JavaDoc
 
-### JavaDoc
-
-JavaDocを作成するためには、`JavaDocModel` を構築します。  
+`JavaDoc` を作成するためには、`JavaDocModel` を構築します。  
+`JavaDocModel` は実際のJavaクラスの様々な要素に付与できる `JavaDoc` と１対１の関係性になります。
+`JavaDocModel` は [ClassModelの構成](HowToBuildJava#classmodelの構成) で説明している通り、`ClassModel` 配下の様々な要素へ設定することで自動生成することが可能です。 
 実装例を示します。  
 
 ```java
@@ -26,14 +26,16 @@ JavaDocModel.builder()
  */
 ```
 
-JavaDocを付与できる要素は、[サポートしている言語仕様](#サポートしている言語仕様) をご確認ください。
+JavaDocを付与できる要素は [ClassModelの構成](HowToBuildJava#classmodelの構成) または、[サポートしている言語仕様](#サポートしている言語仕様) をご確認ください。
 
 ----
 
-### Annoataion
+## Annotaion
 
-アノテーションを作成するためには、`AnnotationModel` を構築します。  
-実装例を示します。
+`Annotaion` を作成するためには、`AnnotaionModel` を構築します。  
+`AnnotaionModel` は実際のJavaクラスの様々な要素に付与できる `Annotaion` と１対１の関係性になります。
+`AnnotaionModel` は [ClassModelの構成](HowToBuildJava#classmodelの構成) で説明している通り、`ClassModel` 配下の様々な要素へ設定することで自動生成することが可能です。 
+実装例を示します。  
 
 ```java
 AnnotationModel.builder()
@@ -59,4 +61,4 @@ import example.MyAnnotation;
 
 アノテーションのクラスに対する `import` は自動的に付与されます。  
 また、`TYPE_USE` にも対応をしています。  
-アノテーションを付与できる要素は、[サポートしている言語仕様](#サポートしている言語仕様) をご確認ください。
+アノテーションを付与できる要素は、 [ClassModelの構成](HowToBuildJava#classmodelの構成) または、[サポートしている言語仕様](#サポートしている言語仕様) をご確認ください。
