@@ -1,5 +1,5 @@
 `Field` を作成するためには、`FieldModel` を構築します。  
-`FieldModel` は実際のJavaクラス（Interface、Enumも含む）と１対１の関係性になります。    
+`FieldModel` は実際のJavaクラスのフィールドと１対１の関係性になります。    
 `FieldModel` は [ClassModelの構成](HowToBuildJava#classmodelの構成) で説明している通り、
 `ClassModel` へ設定することでClassのFieldとして定義することができます。
 
